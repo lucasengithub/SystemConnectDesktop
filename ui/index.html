@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>SystemConnect</title>
+        <link rel="stylesheet" href="../style/tema.css" />
+    </head>
+    <body>
+        <audio id="click" src="../assets/click.mp3" preload="auto"></audio>
+        <section class="topSet">
+            <a onclick="webOpen()">Web</a>
+            <p
+                style="
+                    font-weight: lighter;
+                    font-style: italic;
+                    text-decoration: underline dotted;
+                "
+                onclick="updateDG()"
+            >
+                v1.0.0
+            </p>
+            <a onclick="settingsSC()">Ajustes</a>
+        </section>
+        <img src="../assets/logo.svg" alt="SC" id="logo" />
+        <h1>SystemConnect</h1>
+        <p class="subTitulo">Todo funciona en todas partes.</p>
+        <form id="formCon">
+            <input
+                id="idHold"
+                placeholder="ID de la pantalla"
+                autofocus
+            /><button id="conectar">Conectar</button>
+        </form>
+        <img id="conEL" src="../assets/connect.svg" />
+    </body>
+    <script src="../js/index.js"></script>
+</html>

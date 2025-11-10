@@ -1,0 +1,12 @@
+{
+  "name": "es.lucaspeinado.systemconnect.d",
+  "version": "1.0.0",
+  "description": "Everything works everywhere. ",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "electron ."
+  }
+}
